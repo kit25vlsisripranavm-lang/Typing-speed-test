@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Typing Speed Test</h1>
+    <section class="test-card">
+      <div class="prompt-panel">
+        <label>Type the text below:</label>
+        <div class="prompt-box" id="promptText"></div>
+      </div>
+      <div class="input-panel">
+        <textarea id="userInput"
+          placeholder="Start typing here..."
+          rows="4"></textarea>
+      </div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-value" id="timer">60</span>
+          <span class="stat-label">Seconds Left</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="wpmDisplay">0</span>
+          <span class="stat-label">WPM</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="accuracy">100%</span>
+          <span class="stat-label">Accuracy</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="bestScore">0</span>
+          <span class="stat-label">Best WPM</span>
+        </div>
+      </div>
+      <button id="restartBtn">Restart</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
